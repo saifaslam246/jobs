@@ -1,16 +1,15 @@
-# Job digest - 2026-11-30 17:13 UTC
+# Job digest - 2026-12-02 00:06 UTC
 
-**2182 scanned - 777 relevant - 9 new shortlist - 141 with a direct contact email**
+**2168 scanned - 813 relevant - 10 new shortlist - 126 with a direct contact email**
 
 ## New shortlist
 
-### 83 | Senior Full Stack Product Engineer (TypeScript) - Maze
-`jobicy` | Canada,  Ireland,  Netherlands,  Portugal,  Spain,  UK | salary n/a
+### 89 | Full-Stack Developer - Fluence International, Inc.
+`remotive` | Worldwide | $3.5k–$5k/month - contact: `techjobs@fluencetraining.com`
 
-<https://jobicy.com/jobs/151824-senior-full-stack-product-engineer-typescript>
+<https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
-- **Why:** stack match: aws, graphql, nestjs, next.js, node.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: booking, insurance, saas
-- **CV needs to cover:** kubernetes
+- **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
 
 ### 75 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -18,13 +17,6 @@
 <https://news.ycombinator.com/item?id=50495944>
 
 - **Why:** stack match: nestjs, next.js, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: freelance
-
-### 74 | Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! - iara.
-`arbeitnow` | Paris | salary n/a
-
-<https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663>
-
-- **Why:** stack match: docker, mongodb, node.js, redis, stripe, typescript; core-stack role title; contract/part-time signal: freelance; remote
 
 ### 72 | I'm Sushant Gangurde, A Software Engineer focused on Full-Stack Development and AI-powered applications. I work with React, Next.js, TypeScript, Node.js, Python, PostgreSQL and Mon - I'm Sushant Gangurde, A Software Engineer focused on Full-Stack Development and
 `hn-hiring` | See post | salary n/a - contact: `sushantcs2026@gmail.com`
@@ -41,6 +33,13 @@
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
 
+### 67 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
+`hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
+
+<https://news.ycombinator.com/item?id=50717205>
+
+- **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
+
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
@@ -48,20 +47,27 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 57 | Software Engineer, AI Systems (early career) - Parallel
-`arbeitnow` | Paris | salary n/a
+### 63 | Fullstack-Entwickler:in TypeScript / Next.js (m/w/d) - TomorrowMind GmbH
+`arbeitnow` | Berlin | salary n/a
 
-<https://www.arbeitnow.fr/jobs/companies/parallel/software-engineer-ai-systems-early-career-paris-231160>
+<https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/fullstack-entwicklerin-typescript-nextjs-berlin-52703>
 
-- **Why:** stack match: aws, docker, express, nestjs, node.js, prisma, react, tailwind, typescript; familiar domain: healthcare, insurance; posted in last 48h
-- **CV needs to cover:** kubernetes, terraform
+- **Why:** stack match: next.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; remote
+- **CV needs to cover:** kubernetes
 
-### 57 | Senior Front-End Engineer (Next.js/React) - Real Estate - Truelogic
-`jobicy` | Mexico | salary n/a
+### 61 | Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AWS, Postgres SQL, Plaid, Alpaca, Clerk integrations Mary & Pip is a personal finance and investing pl - Mary & Pip
+`hn-hiring` | See post | salary n/a
 
-<https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2>
+<https://news.ycombinator.com/item?id=50722370>
 
-- **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; core-stack role title; familiar domain: real estate
+- **Why:** stack match: aws, react, react native; JS/TypeScript shop; full-stack role; remote
+
+### 57 | Senior Frontend Developer - Divio
+`arbeitnow` | Germany | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151>
+
+- **Why:** stack match: aws, next.js, node.js, playwright, react, typescript; core-stack role title; remote; EU/Austria friendly
 
 ### 55 | Senior Software Engineer, Backend Engineering - Maven Clinic
 `weworkremotely` | Anywhere in the World | salary n/a - contact: `jsmith@mavenclinic.com`
@@ -76,8 +82,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (926)
+- `hn-hiring`: ok (777)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (30)
-- `weworkremotely`: ok (374)
+- `remotive`: ok (32)
+- `weworkremotely`: ok (409)
