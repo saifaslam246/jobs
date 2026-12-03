@@ -1,6 +1,6 @@
-# Job digest - 2026-12-02 00:06 UTC
+# Job digest - 2026-12-03 05:25 UTC
 
-**2168 scanned - 813 relevant - 10 new shortlist - 126 with a direct contact email**
+**2114 scanned - 801 relevant - 11 new shortlist - 134 with a direct contact email**
 
 ## New shortlist
 
@@ -33,12 +33,26 @@
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
 
+### 68 | Senior Software Engineer Full-stack - CDI - Solteo
+`arbeitnow` | Paris | salary n/a
+
+<https://www.arbeitnow.fr/jobs/companies/solteo/senior-software-engineer-full-stack-cdi-paris-247227>
+
+- **Why:** stack match: aws, docker, node.js, postgresql, react, react native, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: saas
+
 ### 67 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
 
 <https://news.ycombinator.com/item?id=50717205>
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
+
+### 67 | Backend Engineer - Node.js / Typescript - cozycozy
+`arbeitnow` | Paris, Île-de-France, France | salary n/a
+
+<https://www.arbeitnow.fr/jobs/companies/cozycozy/backend-engineer-nodejs-typescript-paris-363535>
+
+- **Why:** stack match: mongodb, node.js, postgresql, rxjs, scraping, typescript; JS/TypeScript shop; core-stack role title; familiar domain: booking, insurance
 
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
@@ -47,12 +61,20 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 63 | Fullstack-Entwickler:in TypeScript / Next.js (m/w/d) - TomorrowMind GmbH
-`arbeitnow` | Berlin | salary n/a
+### 64 | Engenheiro(a) de Software Sênior FullStack - Python/React - Lyncas
+`himalayas` | Remote | salary n/a
 
-<https://www.arbeitnow.com/jobs/companies/tomorrowmind-gmbh/fullstack-entwicklerin-typescript-nextjs-berlin-52703>
+<https://himalayas.app/companies/lyncas/jobs/engenheiro-a-de-software-senior-fullstack-python-react?utm_source=api>
 
-- **Why:** stack match: next.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; remote
+- **Why:** stack match: docker, postgresql, react, redis, typescript; JS/TypeScript shop; full-stack role; remote
+- **CV needs to cover:** kubernetes, terraform, gcp
+
+### 63 | Senior Backend Engineer - cozycozy
+`arbeitnow` | Paris, Île-de-France, France | salary n/a
+
+<https://www.arbeitnow.fr/jobs/companies/cozycozy/senior-backend-engineer-paris-321547>
+
+- **Why:** stack match: docker, graphql, mongodb, node.js, postgresql, redis, rxjs, typescript; core-stack role title; familiar domain: booking, insurance, marketplace; posted in last 48h
 - **CV needs to cover:** kubernetes
 
 ### 61 | Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AWS, Postgres SQL, Plaid, Alpaca, Clerk integrations Mary & Pip is a personal finance and investing pl - Mary & Pip
@@ -62,28 +84,13 @@
 
 - **Why:** stack match: aws, react, react native; JS/TypeScript shop; full-stack role; remote
 
-### 57 | Senior Frontend Developer - Divio
-`arbeitnow` | Germany | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151>
-
-- **Why:** stack match: aws, next.js, node.js, playwright, react, typescript; core-stack role title; remote; EU/Austria friendly
-
-### 55 | Senior Software Engineer, Backend Engineering - Maven Clinic
-`weworkremotely` | Anywhere in the World | salary n/a - contact: `jsmith@mavenclinic.com`
-
-<https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering>
-
-- **Why:** stack match: aws; core-stack role title; contract/part-time signal: contract; remote
-- **CV needs to cover:** go, java, azure, microservices
-
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (777)
+- `hn-hiring`: ok (847)
 - `jobicy`: ok (100)
-- `remoteok`: ok (100)
+- `remoteok`: FAILED (0) - GET failed after 3 attempts: https://remoteok.com/api (The read operation timed out)
 - `remotive`: ok (32)
-- `weworkremotely`: ok (409)
+- `weworkremotely`: ok (428)

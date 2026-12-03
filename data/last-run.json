@@ -1,10 +1,10 @@
 {
   "stats": {
-    "scanned": 2168,
-    "kept": 813,
-    "shortlist": 10,
-    "with_contact_email": 126,
-    "generated_at": "2026-12-02T00:06:16+00:00"
+    "scanned": 2114,
+    "kept": 801,
+    "shortlist": 11,
+    "with_contact_email": 134,
+    "generated_at": "2026-12-03T05:25:10+00:00"
   },
   "sources": {
     "remotive": {
@@ -12,8 +12,9 @@
       "count": 32
     },
     "remoteok": {
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "count": 0,
+      "error": "GET failed after 3 attempts: https://remoteok.com/api (The read operation timed out)"
     },
     "arbeitnow": {
       "ok": true,
@@ -29,11 +30,11 @@
     },
     "weworkremotely": {
       "ok": true,
-      "count": 409
+      "count": 428
     },
     "hn-hiring": {
       "ok": true,
-      "count": 777
+      "count": 847
     },
     "adzuna": {
       "ok": false,
