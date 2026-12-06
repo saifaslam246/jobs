@@ -1,15 +1,15 @@
 {
   "stats": {
-    "scanned": 2303,
-    "kept": 1002,
-    "shortlist": 13,
-    "with_contact_email": 174,
-    "generated_at": "2026-12-05T14:35:36+00:00"
+    "scanned": 2333,
+    "kept": 1016,
+    "shortlist": 14,
+    "with_contact_email": 177,
+    "generated_at": "2026-12-06T14:35:04+00:00"
   },
   "sources": {
     "remotive": {
       "ok": true,
-      "count": 30
+      "count": 28
     },
     "remoteok": {
       "ok": true,
@@ -29,11 +29,11 @@
     },
     "weworkremotely": {
       "ok": true,
-      "count": 478
+      "count": 495
     },
     "hn-hiring": {
       "ok": true,
-      "count": 879
+      "count": 882
     },
     "adzuna": {
       "ok": false,

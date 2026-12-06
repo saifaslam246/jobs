@@ -1,6 +1,6 @@
-# Job digest - 2026-12-05 14:35 UTC
+# Job digest - 2026-12-06 14:35 UTC
 
-**2303 scanned - 1002 relevant - 13 new shortlist - 174 with a direct contact email**
+**2333 scanned - 1016 relevant - 14 new shortlist - 177 with a direct contact email**
 
 ## New shortlist
 
@@ -10,6 +10,14 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
+
+### 75 | Senior Full-Stack Engineer (m/f/d) - Buying Labs
+`arbeitnow` | Hamburg | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/buying-labs/senior-full-stack-engineer-hamburg-267426>
+
+- **Why:** stack match: aws, docker, express, node.js, postgresql, prisma, react, redis, typescript; full-stack role; contract/part-time signal: b2b; posted in last 48h
+- **CV needs to cover:** go, rabbitmq, german
 
 ### 74 | Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! - iara.
 `arbeitnow` | Paris | salary n/a
@@ -40,6 +48,13 @@
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
 
+### 66 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
+`hn-hiring` | See post | salary n/a
+
+<https://news.ycombinator.com/item?id=50779805>
+
+- **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
+
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
@@ -54,14 +69,6 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 62 | Senior Backend Engineer, Compliance Engineering - Reddit
-`weworkremotely` | Anywhere in the World | salary n/a
-
-<https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>
-
-- **Why:** stack match: aws, docker, graphql, redis; core-stack role title; contract/part-time signal: contractor; remote
-- **CV needs to cover:** go
-
 ### 60 | Front End Software Engineer, Consumer Engineering - Reddit
 `weworkremotely` | Anywhere in the World | salary n/a
 
@@ -69,13 +76,13 @@
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
-### 59 | Frontend Engineering Team Lead - MarTech - Sporty Group
-`jobicy` | Europe | salary n/a
+### 58 | Senior Backend Engineer, Compliance Engineering - Reddit
+`weworkremotely` | Anywhere in the World | salary n/a
 
-<https://jobicy.com/jobs/149869-frontend-engineering-team-lead-martech>
+<https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>
 
-- **Why:** stack match: aws, ngrx, node.js, offline, playwright, typescript; JS/TypeScript shop; core-stack role title; EU/Austria friendly
-- **CV needs to cover:** kubernetes, java, vue
+- **Why:** stack match: aws, docker, graphql, redis; core-stack role title; contract/part-time signal: contractor; remote
+- **CV needs to cover:** go
 
 ### 57 | Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AWS, Postgres SQL, Plaid, Alpaca, Clerk integrations Mary & Pip is a personal finance and investing pl - Mary & Pip
 `hn-hiring` | See post | salary n/a
@@ -105,8 +112,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (879)
+- `hn-hiring`: ok (882)
 - `jobicy`: ok (100)
 - `remoteok`: ok (99)
-- `remotive`: ok (30)
-- `weworkremotely`: ok (478)
+- `remotive`: ok (28)
+- `weworkremotely`: ok (495)
