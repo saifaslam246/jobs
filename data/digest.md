@@ -1,30 +1,15 @@
-# Job digest - 2026-12-06 14:35 UTC
+# Job digest - 2026-12-07 17:21 UTC
 
-**2333 scanned - 1016 relevant - 14 new shortlist - 177 with a direct contact email**
+**2294 scanned - 1017 relevant - 15 new shortlist - 177 with a direct contact email**
 
 ## New shortlist
 
-### 89 | Full-Stack Developer - Fluence International, Inc.
+### 85 | Full-Stack Developer - Fluence International, Inc.
 `remotive` | Worldwide | $3.5k–$5k/month - contact: `techjobs@fluencetraining.com`
 
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 75 | Senior Full-Stack Engineer (m/f/d) - Buying Labs
-`arbeitnow` | Hamburg | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/buying-labs/senior-full-stack-engineer-hamburg-267426>
-
-- **Why:** stack match: aws, docker, express, node.js, postgresql, prisma, react, redis, typescript; full-stack role; contract/part-time signal: b2b; posted in last 48h
-- **CV needs to cover:** go, rabbitmq, german
-
-### 74 | Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap ! - iara.
-`arbeitnow` | Paris | salary n/a
-
-<https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839>
-
-- **Why:** stack match: docker, mongodb, node.js, redis, stripe, typescript; core-stack role title; contract/part-time signal: freelance; remote
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -48,6 +33,13 @@
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
 
+### 68 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
+`hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
+
+<https://news.ycombinator.com/item?id=50785111>
+
+- **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
+
 ### 66 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
 `hn-hiring` | See post | salary n/a
 
@@ -62,6 +54,14 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
+### 64 | AI Full Stack Engineer (m/w/d) - Merantix Momentum
+`arbeitnow` | Berlin | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/merantix-momentum/ai-full-stack-engineer-berlin-480896>
+
+- **Why:** stack match: aws, graphql, mongodb, postgresql, react, typescript; full-stack role; contract/part-time signal: contract, b2b, consulting; familiar domain: fintech, healthcare
+- **CV needs to cover:** kubernetes, gcp
+
 ### 63 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
 
@@ -69,12 +69,20 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 60 | Front End Software Engineer, Consumer Engineering - Reddit
+### 62 | Senior Frontend Software Engineer, Consumer Engineering - Reddit
 `weworkremotely` | Anywhere in the World | salary n/a
 
-<https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs>
+<https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs>
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
+
+### 61 | Software Engineer - BHG Financial
+`remoteok` | Remote, Florida | salary n/a
+
+<https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680>
+
+- **Why:** stack match: docker, playwright, react, redis, typescript; JS/TypeScript shop; remote; familiar domain: healthcare
+- **CV needs to cover:** kubernetes, azure
 
 ### 58 | Senior Backend Engineer, Compliance Engineering - Reddit
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -84,6 +92,14 @@
 - **Why:** stack match: aws, docker, graphql, redis; core-stack role title; contract/part-time signal: contractor; remote
 - **CV needs to cover:** go
 
+### 57 | Senior Fullstack Entwickler (m/w/d) - HyPlus Technology GmbH
+`arbeitnow` | Remote job | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-fullstack-entwickler-ratingen-185510>
+
+- **Why:** stack match: angular, mongodb, playwright, postgresql, react, tailwind; full-stack role; remote; posted in last 48h
+- **CV needs to cover:** java, kotlin, vue, kafka, cypress, microservices
+
 ### 57 | Mary & Pip | Full-Stack Software Engineer | REMOTE US | Nodejs, React Native, AWS, Postgres SQL, Plaid, Alpaca, Clerk integrations Mary & Pip is a personal finance and investing pl - Mary & Pip
 `hn-hiring` | See post | salary n/a
 
@@ -91,29 +107,20 @@
 
 - **Why:** stack match: aws, react, react native; JS/TypeScript shop; full-stack role; remote
 
-### 55 | Senior Fullstack AI Engineer (w/m/d) - Stackfuel
-`arbeitnow` | Berlin | salary n/a
+### 56 | Front End Software Engineer, Consumer Engineering - Reddit
+`weworkremotely` | Anywhere in the World | salary n/a
 
-<https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-186730>
+<https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs>
 
-- **Why:** stack match: docker, next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; posted in last 48h
-- **CV needs to cover:** django
-
-### 55 | Senior Fullstack AI Engineer (f/m/d) - Stackfuel
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-310374>
-
-- **Why:** stack match: docker, next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; posted in last 48h
-- **CV needs to cover:** django, german
+- **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (882)
+- `hn-hiring`: ok (885)
 - `jobicy`: ok (100)
-- `remoteok`: ok (99)
+- `remoteok`: ok (100)
 - `remotive`: ok (28)
-- `weworkremotely`: ok (495)
+- `weworkremotely`: ok (491)
