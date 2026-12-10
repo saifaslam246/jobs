@@ -1,6 +1,6 @@
-# Job digest - 2026-12-09 19:12 UTC
+# Job digest - 2026-12-10 21:06 UTC
 
-**2370 scanned - 1037 relevant - 14 new shortlist - 177 with a direct contact email**
+**2397 scanned - 1030 relevant - 16 new shortlist - 186 with a direct contact email**
 
 ## New shortlist
 
@@ -25,7 +25,7 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
-### 70 | Senior React Full-stack Developer - Lemon.io
+### 68 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
 
 <https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>
@@ -33,19 +33,19 @@
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
 
-### 69 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
-`hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
-
-<https://news.ycombinator.com/item?id=50807781>
-
-- **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
-
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
 <https://news.ycombinator.com/item?id=50428062>
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
+
+### 65 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
+`hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
+
+<https://news.ycombinator.com/item?id=50807781>
+
+- **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
 
 ### 64 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
@@ -83,14 +83,6 @@
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
-### 58 | Senior Backend Engineer, Compliance Engineering - Reddit
-`weworkremotely` | Anywhere in the World | salary n/a
-
-<https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs>
-
-- **Why:** stack match: aws, docker, graphql, redis; core-stack role title; contract/part-time signal: contractor; remote
-- **CV needs to cover:** go
-
 ### 57 | Software Engineer - BHG Financial
 `remoteok` | Remote, Florida | salary n/a
 
@@ -106,13 +98,37 @@
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
+### 56 | Principal AI Engineer - Rematiq Gmbh
+`arbeitnow` | Berlin | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/principal-ai-engineer-berlin-23144>
+
+- **Why:** stack match: express, node.js, postgresql, prisma, react, tailwind, typescript; contract/part-time signal: b2b; familiar domain: medtech; posted in last 48h
+- **CV needs to cover:** azure
+
+### 56 | AI Engineer - Vega
+`arbeitnow` | London | salary n/a
+
+<https://www.arbeitnow.co.uk/jobs/companies/vega/ai-engineer-london-423396>
+
+- **Why:** stack match: aws, docker, node.js, playwright, react, tailwind, typescript; contract/part-time signal: contract; familiar domain: insurance; posted in last 48h
+- **CV needs to cover:** kubernetes, java, kafka
+
+### 55 | Senior Software Engineer, White Label Platform - Upstart
+`weworkremotely` | Anywhere in the World | salary n/a
+
+<https://weworkremotely.com/remote-jobs/upstart-senior-software-engineer-white-label-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>
+
+- **Why:** stack match: aws, next.js, postgresql, react; contract/part-time signal: b2b; remote; familiar domain: insurance, marketplace
+- **CV needs to cover:** kotlin, rails, kafka, azure, gcp, microservices
+
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (907)
+- `hn-hiring`: ok (916)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (26)
-- `weworkremotely`: ok (532)
+- `remotive`: ok (28)
+- `weworkremotely`: ok (541)
