@@ -1,6 +1,6 @@
-# Job digest - 2026-12-10 21:06 UTC
+# Job digest - 2026-12-11 22:12 UTC
 
-**2397 scanned - 1030 relevant - 16 new shortlist - 186 with a direct contact email**
+**2344 scanned - 1057 relevant - 15 new shortlist - 185 with a direct contact email**
 
 ## New shortlist
 
@@ -54,14 +54,6 @@
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
 
-### 63 | Backend Developer (Lead/Senior) - Fullstack - Lingaro
-`jobicy` | Mexico | salary n/a
-
-<https://jobicy.com/jobs/168198-backend-developer-lead-senior-fullstack>
-
-- **Why:** stack match: angular, docker, graphql, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: insurance
-- **CV needs to cover:** kubernetes, terraform, django, kafka, azure, gcp, microservices
-
 ### 62 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
 `hn-hiring` | See post | salary n/a
 
@@ -76,6 +68,22 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
+### 59 | Senior Engineer - Caylent
+`jobicy` | Mexico | salary n/a - contact: `talent@caylent.com`
+
+<https://jobicy.com/jobs/160802-senior-engineer>
+
+- **Why:** stack match: aws, node.js, playwright, react, typescript; contract/part-time signal: consulting; familiar domain: healthcare, insurance, scheduling; direct contact email in posting
+- **CV needs to cover:** terraform, jest
+
+### 59 | Backend Developer (Lead/Senior) - Fullstack - Lingaro
+`jobicy` | Mexico | salary n/a
+
+<https://jobicy.com/jobs/168198-backend-developer-lead-senior-fullstack>
+
+- **Why:** stack match: angular, docker, graphql, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: insurance
+- **CV needs to cover:** kubernetes, terraform, django, kafka, azure, gcp, microservices
+
 ### 58 | Senior Frontend Software Engineer, Consumer Engineering - Reddit
 `weworkremotely` | Anywhere in the World | salary n/a
 
@@ -83,36 +91,21 @@
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
-### 57 | Software Engineer - BHG Financial
-`remoteok` | Remote, Florida | salary n/a
+### 56 | Senior Software Engineer, Full Stack - Osano
+`jobicy` | USA | salary n/a
 
-<https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680>
+<https://jobicy.com/jobs/161168-senior-software-engineer-full-stack-2>
 
-- **Why:** stack match: docker, playwright, react, redis, typescript; JS/TypeScript shop; remote; familiar domain: healthcare
-- **CV needs to cover:** kubernetes, azure
+- **Why:** stack match: aws, node.js, postgresql, react; full-stack role; contract/part-time signal: b2b; familiar domain: insurance, saas
+- **CV needs to cover:** cypress
 
-### 56 | Front End Software Engineer, Consumer Engineering - Reddit
-`weworkremotely` | Anywhere in the World | salary n/a
+### 55 | Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d) - Taxfix
+`arbeitnow` | Stuttgart (Fellbach) | salary n/a
 
-<https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs>
+<https://www.arbeitnow.com/jobs/companies/taxfix/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-206245>
 
-- **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
-
-### 56 | Principal AI Engineer - Rematiq Gmbh
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/principal-ai-engineer-berlin-23144>
-
-- **Why:** stack match: express, node.js, postgresql, prisma, react, tailwind, typescript; contract/part-time signal: b2b; familiar domain: medtech; posted in last 48h
-- **CV needs to cover:** azure
-
-### 56 | AI Engineer - Vega
-`arbeitnow` | London | salary n/a
-
-<https://www.arbeitnow.co.uk/jobs/companies/vega/ai-engineer-london-423396>
-
-- **Why:** stack match: aws, docker, node.js, playwright, react, tailwind, typescript; contract/part-time signal: contract; familiar domain: insurance; posted in last 48h
-- **CV needs to cover:** kubernetes, java, kafka
+- **Why:** stack match: react, react native, typescript; JS/TypeScript shop; full-stack role; posted in last 48h
+- **CV needs to cover:** java, kotlin
 
 ### 55 | Senior Software Engineer, White Label Platform - Upstart
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -127,8 +120,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (916)
+- `hn-hiring`: ok (921)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (28)
+- `remotive`: ok (26)
 - `weworkremotely`: ok (541)
