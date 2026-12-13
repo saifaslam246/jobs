@@ -1,6 +1,6 @@
-# Job digest - 2026-12-12 20:55 UTC
+# Job digest - 2026-12-13 20:08 UTC
 
-**2398 scanned - 1068 relevant - 16 new shortlist - 185 with a direct contact email**
+**2392 scanned - 1082 relevant - 16 new shortlist - 177 with a direct contact email**
 
 ## New shortlist
 
@@ -18,6 +18,14 @@
 
 - **Why:** stack match: aws, graphql, nestjs, node.js, postgresql, react, react native, typescript; core-stack role title; contract/part-time signal: contract; EU/Austria friendly
 - **CV needs to cover:** terraform, go
+
+### 73 | Frontend Engineer React and AWS - Numentica
+`jobicy` | USA | salary n/a
+
+<https://jobicy.com/jobs/145744-frontend-engineer-react-and-aws>
+
+- **Why:** stack match: aws, graphql, next.js, playwright, react, typescript; JS/TypeScript shop; core-stack role title; contract/part-time signal: contract
+- **CV needs to cover:** jest, cypress
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -63,19 +71,12 @@
 
 - **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
 
-### 64 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
+### 60 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
 
 <https://news.ycombinator.com/item?id=50785111>
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
-
-### 62 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
-`hn-hiring` | See post | salary n/a
-
-<https://news.ycombinator.com/item?id=50779805>
-
-- **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
 ### 59 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
@@ -84,14 +85,6 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 59 | Senior Engineer - Caylent
-`jobicy` | Mexico | salary n/a - contact: `talent@caylent.com`
-
-<https://jobicy.com/jobs/160802-senior-engineer>
-
-- **Why:** stack match: aws, node.js, playwright, react, typescript; contract/part-time signal: consulting; familiar domain: healthcare, insurance, scheduling; direct contact email in posting
-- **CV needs to cover:** terraform, jest
-
 ### 59 | Senior Software Engineer (Node/Vue/TypeScript) - Remote Europe - Reedsy
 `jobicy` | Europe | salary n/a
 
@@ -99,6 +92,13 @@
 
 - **Why:** stack match: mongodb, redis, typescript; JS/TypeScript shop; core-stack role title; remote
 - **CV needs to cover:** vue
+
+### 58 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
+`hn-hiring` | See post | salary n/a
+
+<https://news.ycombinator.com/item?id=50779805>
+
+- **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
 ### 58 | Founding Product Engineer, AI & Full-stack - Eleve Talent
 `arbeitnow` | Remote | salary n/a
@@ -114,21 +114,20 @@
 
 - **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
-### 56 | Senior Software Engineer, Full Stack - Osano
-`jobicy` | USA | salary n/a
+### 56 | Senior Frontend Engineer (gn) - Ingestro
+`arbeitnow` | Berlin, Berlin, Germany | salary n/a
 
-<https://jobicy.com/jobs/161168-senior-software-engineer-full-stack-2>
+<https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460>
 
-- **Why:** stack match: aws, node.js, postgresql, react; full-stack role; contract/part-time signal: b2b; familiar domain: insurance, saas
-- **CV needs to cover:** cypress
+- **Why:** stack match: aws, react, typescript; JS/TypeScript shop; core-stack role title; contract/part-time signal: b2b
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (921)
+- `hn-hiring`: ok (922)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (24)
-- `weworkremotely`: ok (561)
+- `weworkremotely`: ok (566)
