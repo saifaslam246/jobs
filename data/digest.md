@@ -1,6 +1,6 @@
-# Job digest - 2026-12-13 20:08 UTC
+# Job digest - 2026-12-14 23:02 UTC
 
-**2392 scanned - 1082 relevant - 16 new shortlist - 177 with a direct contact email**
+**2390 scanned - 1105 relevant - 13 new shortlist - 179 with a direct contact email**
 
 ## New shortlist
 
@@ -10,14 +10,6 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 74 | Senior Backend Engineer | Feeld - GT
-`jobicy` | Europe | salary n/a
-
-<https://jobicy.com/jobs/161264-senior-backend-engineer-feeld>
-
-- **Why:** stack match: aws, graphql, nestjs, node.js, postgresql, react, react native, typescript; core-stack role title; contract/part-time signal: contract; EU/Austria friendly
-- **CV needs to cover:** terraform, go
 
 ### 73 | Frontend Engineer React and AWS - Numentica
 `jobicy` | USA | salary n/a
@@ -41,13 +33,13 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
-### 69 | Full Stack Developer - Java & React (f/m/d) - ecosio
-`jobicy` | Austria,  Croatia,  Germany,  Hungary,  Italy,  Portugal,  Spain,  UK | salary n/a
+### 71 | Lead Engineer / Tech Lead (w/m/d) Full-Stack - Evalion GmbH
+`arbeitnow` | Berlin | salary n/a
 
-<https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4>
+<https://www.arbeitnow.com/jobs/companies/evalion-gmbh/lead-engineer-tech-lead-full-stack-berlin-21772>
 
-- **Why:** stack match: angular, aws, mongodb, react, redis, typescript; full-stack role; contract/part-time signal: b2b; EU/Austria friendly
-- **CV needs to cover:** kubernetes, java, vue, elasticsearch
+- **Why:** stack match: docker, express, node.js, playwright, postgresql, prisma, react, redis, tailwind, typescript; full-stack role; familiar domain: proptech; posted in last 48h
+- **CV needs to cover:** django, rabbitmq
 
 ### 68 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -71,6 +63,13 @@
 
 - **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
 
+### 62 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
+`hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
+
+<https://news.ycombinator.com/item?id=50893107>
+
+- **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
+
 ### 60 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
 
@@ -85,34 +84,12 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 59 | Senior Software Engineer (Node/Vue/TypeScript) - Remote Europe - Reedsy
-`jobicy` | Europe | salary n/a
-
-<https://jobicy.com/jobs/161358-senior-software-engineer-node-vue-typescript-remote-europe>
-
-- **Why:** stack match: mongodb, redis, typescript; JS/TypeScript shop; core-stack role title; remote
-- **CV needs to cover:** vue
-
 ### 58 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
 `hn-hiring` | See post | salary n/a
 
 <https://news.ycombinator.com/item?id=50779805>
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
-
-### 58 | Founding Product Engineer, AI & Full-stack - Eleve Talent
-`arbeitnow` | Remote | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115>
-
-- **Why:** stack match: aws, nestjs, node.js, react, typescript; full-stack role; remote; familiar domain: booking, healthcare, insurance
-
-### 58 | Senior Frontend Software Engineer, Consumer Engineering - Reddit
-`weworkremotely` | Anywhere in the World | salary n/a
-
-<https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs>
-
-- **Why:** stack match: graphql, next.js, react, typescript; core-stack role title; contract/part-time signal: contractor; remote
 
 ### 56 | Senior Frontend Engineer (gn) - Ingestro
 `arbeitnow` | Berlin, Berlin, Germany | salary n/a
@@ -126,8 +103,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (922)
+- `hn-hiring`: ok (924)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (24)
-- `weworkremotely`: ok (566)
+- `weworkremotely`: ok (543)
