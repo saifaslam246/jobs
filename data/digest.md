@@ -1,6 +1,6 @@
-# Job digest - 2026-12-16 01:25 UTC
+# Job digest - 2026-12-16 16:10 UTC
 
-**2382 scanned - 1085 relevant - 12 new shortlist - 183 with a direct contact email**
+**2259 scanned - 1044 relevant - 12 new shortlist - 189 with a direct contact email**
 
 ## New shortlist
 
@@ -95,8 +95,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (930)
+- `hn-hiring`: ok (931)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (22)
-- `weworkremotely`: ok (540)
+- `remotive`: ok (24)
+- `weworkremotely`: ok (534)
