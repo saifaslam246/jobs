@@ -1,6 +1,6 @@
-# Job digest - 2026-12-14 23:02 UTC
+# Job digest - 2026-12-16 01:25 UTC
 
-**2390 scanned - 1105 relevant - 13 new shortlist - 179 with a direct contact email**
+**2382 scanned - 1085 relevant - 12 new shortlist - 183 with a direct contact email**
 
 ## New shortlist
 
@@ -10,14 +10,6 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 73 | Frontend Engineer React and AWS - Numentica
-`jobicy` | USA | salary n/a
-
-<https://jobicy.com/jobs/145744-frontend-engineer-react-and-aws>
-
-- **Why:** stack match: aws, graphql, next.js, playwright, react, typescript; JS/TypeScript shop; core-stack role title; contract/part-time signal: contract
-- **CV needs to cover:** jest, cypress
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -32,14 +24,6 @@
 <https://news.ycombinator.com/item?id=50388471>
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
-
-### 71 | Lead Engineer / Tech Lead (w/m/d) Full-Stack - Evalion GmbH
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/evalion-gmbh/lead-engineer-tech-lead-full-stack-berlin-21772>
-
-- **Why:** stack match: docker, express, node.js, playwright, postgresql, prisma, react, redis, tailwind, typescript; full-stack role; familiar domain: proptech; posted in last 48h
-- **CV needs to cover:** django, rabbitmq
 
 ### 68 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -56,12 +40,12 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 65 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
-`hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
+### 65 | InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, part - InstaSupply
+`hn-hiring` | See post | salary n/a - contact: `hiring@instasupply.ca`
 
-<https://news.ycombinator.com/item?id=50807781>
+<https://news.ycombinator.com/item?id=50899659>
 
-- **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
+- **Why:** stack match: postgresql, react, react native, stripe; JS/TypeScript shop; full-stack role; remote
 
 ### 62 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
 `hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
@@ -69,6 +53,13 @@
 <https://news.ycombinator.com/item?id=50893107>
 
 - **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
+
+### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
+`hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
+
+<https://news.ycombinator.com/item?id=50807781>
+
+- **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
 
 ### 60 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
@@ -91,20 +82,21 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 56 | Senior Frontend Engineer (gn) - Ingestro
-`arbeitnow` | Berlin, Berlin, Germany | salary n/a
+### 55 | Senior Backend Engineer (Data serving) - Pleo
+`jobicy` | Denmark,  Portugal,  Spain,  UK | salary n/a - contact: `belonging@pleo.io`
 
-<https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460>
+<https://jobicy.com/jobs/162192-senior-backend-engineer-data-serving-2>
 
-- **Why:** stack match: aws, react, typescript; JS/TypeScript shop; core-stack role title; contract/part-time signal: b2b
+- **Why:** stack match: aws, docker, postgresql; core-stack role title; contract/part-time signal: contract; familiar domain: fintech, healthcare
+- **CV needs to cover:** kubernetes, go, kotlin, kafka, gcp
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (924)
+- `hn-hiring`: ok (930)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (24)
-- `weworkremotely`: ok (543)
+- `remotive`: ok (22)
+- `weworkremotely`: ok (540)
