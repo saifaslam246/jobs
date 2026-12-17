@@ -1,6 +1,6 @@
-# Job digest - 2026-12-16 16:10 UTC
+# Job digest - 2026-12-17 11:49 UTC
 
-**2259 scanned - 1044 relevant - 12 new shortlist - 189 with a direct contact email**
+**2402 scanned - 1065 relevant - 11 new shortlist - 190 with a direct contact email**
 
 ## New shortlist
 
@@ -40,19 +40,12 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 65 | InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, part - InstaSupply
+### 61 | InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, part - InstaSupply
 `hn-hiring` | See post | salary n/a - contact: `hiring@instasupply.ca`
 
 <https://news.ycombinator.com/item?id=50899659>
 
 - **Why:** stack match: postgresql, react, react native, stripe; JS/TypeScript shop; full-stack role; remote
-
-### 62 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
-`hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
-
-<https://news.ycombinator.com/item?id=50893107>
-
-- **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
 
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -82,21 +75,20 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 55 | Senior Backend Engineer (Data serving) - Pleo
-`jobicy` | Denmark,  Portugal,  Spain,  UK | salary n/a - contact: `belonging@pleo.io`
+### 58 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
+`hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
 
-<https://jobicy.com/jobs/162192-senior-backend-engineer-data-serving-2>
+<https://news.ycombinator.com/item?id=50893107>
 
-- **Why:** stack match: aws, docker, postgresql; core-stack role title; contract/part-time signal: contract; familiar domain: fintech, healthcare
-- **CV needs to cover:** kubernetes, go, kotlin, kafka, gcp
+- **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (931)
+- `hn-hiring`: ok (932)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (24)
-- `weworkremotely`: ok (534)
+- `weworkremotely`: ok (523)
