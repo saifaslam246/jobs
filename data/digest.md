@@ -1,6 +1,6 @@
-# Job digest - 2026-12-18 11:29 UTC
+# Job digest - 2026-12-19 10:54 UTC
 
-**2377 scanned - 1080 relevant - 16 new shortlist - 187 with a direct contact email**
+**2383 scanned - 1051 relevant - 16 new shortlist - 174 with a direct contact email**
 
 ## New shortlist
 
@@ -41,6 +41,13 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
+### 70 | Senior Full-stack Engineer - Limbic
+`jobicy` | Canada | salary n/a
+
+<https://jobicy.com/jobs/153380-senior-full-stack-engineer-2>
+
+- **Why:** stack match: aws, graphql, mongodb, node.js, postgresql, react, react native, redis, typescript; full-stack role; familiar domain: fintech, healthcare; posted in last 48h
+
 ### 68 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
 
@@ -69,14 +76,6 @@
 <https://news.ycombinator.com/item?id=50807781>
 
 - **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
-
-### 61 | Full-Stack Engineer (AI-Native) (m/f/d) - ZAUBAR
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111>
-
-- **Why:** stack match: aws, docker, graphql, next.js, node.js, postgresql, react, redis, typescript; full-stack role; posted in last 48h
-- **CV needs to cover:** kotlin, swift, vue, azure, german
 
 ### 60 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
@@ -114,21 +113,21 @@
 
 - **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
 
-### 56 | Product Engineer (Web) - Searoutes
-`arbeitnow` | Germany | salary n/a
+### 55 | Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d) - Steuerbot
+`arbeitnow` | Stuttgart (Fellbach) | salary n/a
 
-<https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248>
+<https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414>
 
-- **Why:** stack match: playwright, postgresql, react, tailwind, typescript; JS/TypeScript shop; remote; EU/Austria friendly
-- **CV needs to cover:** java, storybook
+- **Why:** stack match: react, react native, typescript; JS/TypeScript shop; full-stack role; posted in last 48h
+- **CV needs to cover:** java, kotlin
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (932)
+- `hn-hiring`: ok (929)
 - `jobicy`: ok (100)
-- `remoteok`: ok (100)
+- `remoteok`: ok (99)
 - `remotive`: ok (26)
-- `weworkremotely`: ok (513)
+- `weworkremotely`: ok (496)
