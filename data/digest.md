@@ -1,6 +1,6 @@
-# Job digest - 2026-12-19 10:54 UTC
+# Job digest - 2026-12-20 10:58 UTC
 
-**2383 scanned - 1051 relevant - 16 new shortlist - 174 with a direct contact email**
+**2359 scanned - 1059 relevant - 13 new shortlist - 174 with a direct contact email**
 
 ## New shortlist
 
@@ -10,22 +10,6 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 81 | Full-Stack Engineer (Mid-Level): Product Application Team - Logz.io
-`jobicy` | Poland | salary n/a
-
-<https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team>
-
-- **Why:** stack match: aws, docker, express, node.js, playwright, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
-- **CV needs to cover:** kubernetes, elasticsearch, jest
-
-### 77 | Développeur Node.js / Full Stack H/F - MOBIAPPS
-`arbeitnow` | Nantes, Pays de la Loire, France | salary n/a
-
-<https://www.arbeitnow.fr/jobs/companies/mobiapps/developpeur-nodejs-full-stack-h-f-nantes-263521>
-
-- **Why:** stack match: angular, aws, docker, flutter, graphql, node.js, react, typescript; full-stack role; contract/part-time signal: consultant; posted in last 48h
-- **CV needs to cover:** vue, azure, gcp, microservices
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -41,6 +25,14 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
+### 70 | Lead Full Stack Engineer - Akersystems
+`arbeitnow` | Remote/Home Based | salary n/a
+
+<https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689>
+
+- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; remote; familiar domain: insurance
+- **CV needs to cover:** kubernetes, java, kafka, azure
+
 ### 70 | Senior Full-stack Engineer - Limbic
 `jobicy` | Canada | salary n/a
 
@@ -48,27 +40,12 @@
 
 - **Why:** stack match: aws, graphql, mongodb, node.js, postgresql, react, react native, redis, typescript; full-stack role; familiar domain: fintech, healthcare; posted in last 48h
 
-### 68 | Senior React Full-stack Developer - Lemon.io
-`weworkremotely` | Anywhere in the World | salary n/a
-
-<https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>
-
-- **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
-- **CV needs to cover:** rust, vue, svelte, rails, azure, gcp
-
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
 <https://news.ycombinator.com/item?id=50428062>
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
-
-### 61 | InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, part - InstaSupply
-`hn-hiring` | See post | salary n/a - contact: `hiring@instasupply.ca`
-
-<https://news.ycombinator.com/item?id=50899659>
-
-- **Why:** stack match: postgresql, react, react native, stripe; JS/TypeScript shop; full-stack role; remote
 
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -98,20 +75,20 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 58 | Software Engineer - Backend/DevOps (Full-time) - Dufour Aerospace
-`arbeitnow` | Dübendorf | salary n/a
-
-<https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/software-engineer-backend-devops-full-time-dubendorf-20955>
-
-- **Why:** stack match: aws, docker, mongodb, node.js, postgresql, websocket; core-stack role title; contract/part-time signal: contract; familiar domain: logistics
-- **CV needs to cover:** vue
-
 ### 58 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
 `hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
 
 <https://news.ycombinator.com/item?id=50893107>
 
 - **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
+
+### 55 | Freelance Senior Mobile Engineer (Monetization) - BeReal - BeReal
+`arbeitnow` | Paris | salary n/a
+
+<https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384>
+
+- **Why:** stack match: nestjs, node.js, postgresql, redis, typescript; core-stack role title; contract/part-time signal: freelance; familiar domain: healthcare
+- **CV needs to cover:** go, kotlin, swift, gcp
 
 ### 55 | Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d) - Steuerbot
 `arbeitnow` | Stuttgart (Fellbach) | salary n/a
@@ -129,5 +106,5 @@
 - `hn-hiring`: ok (929)
 - `jobicy`: ok (100)
 - `remoteok`: ok (99)
-- `remotive`: ok (26)
-- `weworkremotely`: ok (496)
+- `remotive`: ok (28)
+- `weworkremotely`: ok (478)
