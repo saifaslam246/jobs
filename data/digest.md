@@ -1,10 +1,10 @@
-# Job digest - 2026-12-20 10:58 UTC
+# Job digest - 2026-12-21 13:22 UTC
 
-**2359 scanned - 1059 relevant - 13 new shortlist - 174 with a direct contact email**
+**2303 scanned - 1048 relevant - 13 new shortlist - 171 with a direct contact email**
 
 ## New shortlist
 
-### 85 | Full-Stack Developer - Fluence International, Inc.
+### 83 | Full-Stack Developer - Fluence International, Inc.
 `remotive` | Worldwide | $3.5k–$5k/month - contact: `techjobs@fluencetraining.com`
 
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
@@ -25,20 +25,12 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
-### 70 | Lead Full Stack Engineer - Akersystems
-`arbeitnow` | Remote/Home Based | salary n/a
+### 70 | Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote - notara GmbH
+`arbeitnow` | Berlin | salary n/a
 
-<https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689>
+<https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216>
 
-- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; remote; familiar domain: insurance
-- **CV needs to cover:** kubernetes, java, kafka, azure
-
-### 70 | Senior Full-stack Engineer - Limbic
-`jobicy` | Canada | salary n/a
-
-<https://jobicy.com/jobs/153380-senior-full-stack-engineer-2>
-
-- **Why:** stack match: aws, graphql, mongodb, node.js, postgresql, react, react native, redis, typescript; full-stack role; familiar domain: fintech, healthcare; posted in last 48h
+- **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; core-stack role title; remote
 
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
@@ -46,6 +38,21 @@
 <https://news.ycombinator.com/item?id=50428062>
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
+
+### 65 | Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote - notara GmbH
+`arbeitnow` | Berlin | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653>
+
+- **Why:** stack match: next.js, postgresql, react, typescript; JS/TypeScript shop; core-stack role title; remote
+
+### 62 | Lead Full Stack Engineer - Aker Systems
+`jobicy` | UK | salary n/a
+
+<https://jobicy.com/jobs/170154-lead-full-stack-engineer>
+
+- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; familiar domain: insurance; posted in last 48h
+- **CV needs to cover:** kubernetes, java, kafka, azure
 
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -82,21 +89,13 @@
 
 - **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
 
-### 55 | Freelance Senior Mobile Engineer (Monetization) - BeReal - BeReal
-`arbeitnow` | Paris | salary n/a
+### 55 | Senior Back End Engineer - Horizon3.ai
+`jobicy` | USA | salary n/a
 
-<https://www.arbeitnow.fr/jobs/companies/bereal/freelance-senior-mobile-engineer-monetization-bereal-paris-317384>
+<https://jobicy.com/jobs/163548-senior-back-end-engineer-2>
 
-- **Why:** stack match: nestjs, node.js, postgresql, redis, typescript; core-stack role title; contract/part-time signal: freelance; familiar domain: healthcare
-- **CV needs to cover:** go, kotlin, swift, gcp
-
-### 55 | Senior Fullstack-Entwickler:in [TypeScript, React, React-Native] (w/m/d) - Steuerbot
-`arbeitnow` | Stuttgart (Fellbach) | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/steuerbot/senior-fullstack-entwicklerin-typescript-react-react-native-fellbach-164414>
-
-- **Why:** stack match: react, react native, typescript; JS/TypeScript shop; full-stack role; posted in last 48h
-- **CV needs to cover:** java, kotlin
+- **Why:** stack match: aws, docker, graphql, postgresql, typescript; core-stack role title; contract/part-time signal: consulting; familiar domain: insurance
+- **CV needs to cover:** kubernetes, go, java, azure, gcp
 
 ## Source health
 
@@ -106,5 +105,5 @@
 - `hn-hiring`: ok (929)
 - `jobicy`: ok (100)
 - `remoteok`: ok (99)
-- `remotive`: ok (28)
-- `weworkremotely`: ok (478)
+- `remotive`: ok (26)
+- `weworkremotely`: ok (459)
