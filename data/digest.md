@@ -1,6 +1,6 @@
-# Job digest - 2026-12-21 13:22 UTC
+# Job digest - 2026-12-22 12:52 UTC
 
-**2303 scanned - 1048 relevant - 13 new shortlist - 171 with a direct contact email**
+**2307 scanned - 1025 relevant - 13 new shortlist - 173 with a direct contact email**
 
 ## New shortlist
 
@@ -18,6 +18,14 @@
 
 - **Why:** stack match: nestjs, next.js, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: freelance
 
+### 73 | Senior Full-Stack Engineer (AI-First) - CDI - Solteo
+`arbeitnow` | Paris | salary n/a
+
+<https://www.arbeitnow.fr/jobs/companies/solteo/senior-full-stack-engineer-ai-first-cdi-paris-54225>
+
+- **Why:** stack match: angular, aws, docker, node.js, postgresql, react, react native, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: saas
+- **CV needs to cover:** vue
+
 ### 72 | I'm Sushant Gangurde, A Software Engineer focused on Full-Stack Development and AI-powered applications. I work with React, Next.js, TypeScript, Node.js, Python, PostgreSQL and Mon - I'm Sushant Gangurde, A Software Engineer focused on Full-Stack Development and
 `hn-hiring` | See post | salary n/a - contact: `sushantcs2026@gmail.com`
 
@@ -25,34 +33,12 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
-### 70 | Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote - notara GmbH
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216>
-
-- **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; core-stack role title; remote
-
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
 <https://news.ycombinator.com/item?id=50428062>
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
-
-### 65 | Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote - notara GmbH
-`arbeitnow` | Berlin | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653>
-
-- **Why:** stack match: next.js, postgresql, react, typescript; JS/TypeScript shop; core-stack role title; remote
-
-### 62 | Lead Full Stack Engineer - Aker Systems
-`jobicy` | UK | salary n/a
-
-<https://jobicy.com/jobs/170154-lead-full-stack-engineer>
-
-- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; familiar domain: insurance; posted in last 48h
-- **CV needs to cover:** kubernetes, java, kafka, azure
 
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -75,6 +61,14 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
+### 59 | Senior Python Engineer – AI Agents for B2B Sales - enmit
+`arbeitnow` | Berlin | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334>
+
+- **Why:** stack match: aws, mongodb, next.js, react, redis, typescript; contract/part-time signal: b2b; remote; posted in last 48h
+- **CV needs to cover:** go, german
+
 ### 58 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
 `hn-hiring` | See post | salary n/a
 
@@ -82,12 +76,13 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 58 | half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook - half radiation llc
-`hn-hiring` | See post | salary n/a - contact: `gontoregames@gmail.com`
+### 58 | Lead Full Stack Engineer - Aker Systems
+`jobicy` | UK | salary n/a
 
-<https://news.ycombinator.com/item?id=50893107>
+<https://jobicy.com/jobs/170154-lead-full-stack-engineer>
 
-- **Why:** stack match: next.js, postgresql, stripe, typescript; JS/TypeScript shop; contract/part-time signal: b2b, hourly, fractional; remote
+- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; familiar domain: insurance
+- **CV needs to cover:** kubernetes, java, kafka, azure
 
 ### 55 | Senior Back End Engineer - Horizon3.ai
 `jobicy` | USA | salary n/a
@@ -97,13 +92,21 @@
 - **Why:** stack match: aws, docker, graphql, postgresql, typescript; core-stack role title; contract/part-time signal: consulting; familiar domain: insurance
 - **CV needs to cover:** kubernetes, go, java, azure, gcp
 
+### 55 | Staff Software Engineer - M365 - NetDocuments
+`jobicy` | USA | salary n/a - contact: `hrgroup@netdocuments.com`
+
+<https://jobicy.com/jobs/170286-staff-software-engineer-m365>
+
+- **Why:** stack match: aws, graphql, node.js, react, typescript; contract/part-time signal: b2b; familiar domain: healthcare, saas; direct contact email in posting
+- **CV needs to cover:** java, kafka, microservices
+
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (929)
+- `hn-hiring`: ok (928)
 - `jobicy`: ok (100)
 - `remoteok`: ok (99)
 - `remotive`: ok (26)
-- `weworkremotely`: ok (459)
+- `weworkremotely`: ok (441)
