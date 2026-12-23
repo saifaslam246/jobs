@@ -1,6 +1,6 @@
-# Job digest - 2026-12-22 12:52 UTC
+# Job digest - 2026-12-23 12:32 UTC
 
-**2307 scanned - 1025 relevant - 13 new shortlist - 173 with a direct contact email**
+**2268 scanned - 973 relevant - 13 new shortlist - 178 with a direct contact email**
 
 ## New shortlist
 
@@ -10,6 +10,14 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
+
+### 78 | Senior React Full-stack Developer - Lemon.io
+`weworkremotely` | Anywhere in the World | salary n/a
+
+<https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>
+
+- **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
+- **CV needs to cover:** rust, java, vue, svelte, azure, gcp
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -54,20 +62,13 @@
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
 
-### 59 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
-`hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
-
-<https://news.ycombinator.com/item?id=50717205>
-
-- **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
-
-### 59 | Senior Python Engineer – AI Agents for B2B Sales - enmit
+### 60 | Senior Product Engineer - sustaind GmbH
 `arbeitnow` | Berlin | salary n/a
 
-<https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334>
+<https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719>
 
-- **Why:** stack match: aws, mongodb, next.js, react, redis, typescript; contract/part-time signal: b2b; remote; posted in last 48h
-- **CV needs to cover:** go, german
+- **Why:** stack match: aws, nestjs, react, redis, typescript; contract/part-time signal: b2b; remote; familiar domain: insurance, saas
+- **CV needs to cover:** kubernetes, terraform
 
 ### 58 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
 `hn-hiring` | See post | salary n/a
@@ -76,29 +77,28 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 58 | Lead Full Stack Engineer - Aker Systems
-`jobicy` | UK | salary n/a
+### 57 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
+`hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
 
-<https://jobicy.com/jobs/170154-lead-full-stack-engineer>
+<https://news.ycombinator.com/item?id=50717205>
 
-- **Why:** stack match: angular, aws, graphql, node.js, postgresql, react, redis, typescript; full-stack role; familiar domain: insurance
-- **CV needs to cover:** kubernetes, java, kafka, azure
+- **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 55 | Senior Back End Engineer - Horizon3.ai
-`jobicy` | USA | salary n/a
+### 57 | Senior Mobile Engineer iOS & Android (m/f/d) - Hilobyaktiia
+`arbeitnow` | Germany | salary n/a
 
-<https://jobicy.com/jobs/163548-senior-back-end-engineer-2>
+<https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-germany-199303>
 
-- **Why:** stack match: aws, docker, graphql, postgresql, typescript; core-stack role title; contract/part-time signal: consulting; familiar domain: insurance
-- **CV needs to cover:** kubernetes, go, java, azure, gcp
+- **Why:** stack match: aws, flutter, mongodb, react, react native, typescript; core-stack role title; remote; EU/Austria friendly
+- **CV needs to cover:** java, kotlin, swift
 
-### 55 | Staff Software Engineer - M365 - NetDocuments
-`jobicy` | USA | salary n/a - contact: `hrgroup@netdocuments.com`
+### 56 | Senior Backend Engineer Architecture (m/f/d) - Hilobyaktiia
+`arbeitnow` | France | salary n/a
 
-<https://jobicy.com/jobs/170286-staff-software-engineer-m365>
+<https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-france-153206>
 
-- **Why:** stack match: aws, graphql, node.js, react, typescript; contract/part-time signal: b2b; familiar domain: healthcare, saas; direct contact email in posting
-- **CV needs to cover:** java, kafka, microservices
+- **Why:** stack match: aws, docker, mongodb, postgresql; core-stack role title; contract/part-time signal: b2b; remote
+- **CV needs to cover:** terraform, java, microservices
 
 ## Source health
 
@@ -107,6 +107,6 @@
 - `himalayas`: ok (20)
 - `hn-hiring`: ok (928)
 - `jobicy`: ok (100)
-- `remoteok`: ok (99)
-- `remotive`: ok (26)
-- `weworkremotely`: ok (441)
+- `remoteok`: ok (100)
+- `remotive`: ok (24)
+- `weworkremotely`: ok (416)
