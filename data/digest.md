@@ -1,6 +1,6 @@
-# Job digest - 2026-12-24 12:40 UTC
+# Job digest - 2026-12-25 12:27 UTC
 
-**2285 scanned - 1020 relevant - 11 new shortlist - 172 with a direct contact email**
+**2262 scanned - 997 relevant - 12 new shortlist - 167 with a direct contact email**
 
 ## New shortlist
 
@@ -11,21 +11,21 @@
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
 
-### 78 | Senior React Full-stack Developer - Lemon.io
+### 77 | Full Stack Developer - Java & React (f/m/d) - ecosio
+`arbeitnow` | Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote | salary n/a
+
+<https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658>
+
+- **Why:** stack match: angular, aws, mongodb, react, redis, typescript; full-stack role; contract/part-time signal: b2b; remote
+- **CV needs to cover:** kubernetes, java, vue, elasticsearch
+
+### 74 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
 
 <https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs>
 
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, java, vue, svelte, azure, gcp
-
-### 77 | Full Stack Developer - Java & React (f/m/d) - ecosio
-`arbeitnow` | Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote | salary n/a
-
-<https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-full-stack-developer-java-react-262610>
-
-- **Why:** stack match: angular, aws, mongodb, react, redis, typescript; full-stack role; contract/part-time signal: b2b; remote
-- **CV needs to cover:** kubernetes, java, vue, elasticsearch
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -47,6 +47,14 @@
 <https://news.ycombinator.com/item?id=50428062>
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
+
+### 62 | Staff Backend Engineer, Hierarchy - ClickUp
+`jobicy` | USA | salary n/a - contact: `AskPeople@ClickUp.com`
+
+<https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2>
+
+- **Why:** stack match: angular, docker, express, nestjs, node.js, postgresql, react, typescript; core-stack role title; familiar domain: saas; direct contact email in posting
+- **CV needs to cover:** kubernetes, vue, kafka, microservices
 
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -89,8 +97,8 @@
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
 - `arbeitnow`: ok (900)
 - `himalayas`: ok (20)
-- `hn-hiring`: ok (926)
+- `hn-hiring`: ok (925)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (24)
-- `weworkremotely`: ok (404)
+- `weworkremotely`: ok (381)
