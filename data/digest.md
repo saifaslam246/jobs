@@ -1,6 +1,6 @@
-# Job digest - 2026-12-25 12:27 UTC
+# Job digest - 2026-12-26 11:49 UTC
 
-**2262 scanned - 997 relevant - 12 new shortlist - 167 with a direct contact email**
+**2253 scanned - 988 relevant - 11 new shortlist - 160 with a direct contact email**
 
 ## New shortlist
 
@@ -10,14 +10,6 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 77 | Full Stack Developer - Java & React (f/m/d) - ecosio
-`arbeitnow` | Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote | salary n/a
-
-<https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658>
-
-- **Why:** stack match: angular, aws, mongodb, react, redis, typescript; full-stack role; contract/part-time signal: b2b; remote
-- **CV needs to cover:** kubernetes, java, vue, elasticsearch
 
 ### 74 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -84,13 +76,12 @@
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
 
-### 55 | Senior Front-end Developer - Hiltermann Lease BV
-`arbeitnow` | Hoofddorp, Noord-Holland, Nederland | salary n/a
+### 56 | Fullstack Engineer - Dispatch
+`jobicy` | USA | salary n/a
 
-<https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/senior-front-end-developer-hoofddorp-371856>
+<https://jobicy.com/jobs/171500-fullstack-engineer-3>
 
-- **Why:** stack match: graphql, next.js, playwright, react, tailwind, typescript; JS/TypeScript shop; core-stack role title; posted in last 48h
-- **CV needs to cover:** azure, jest
+- **Why:** stack match: node.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: fintech, insurance, saas
 
 ## Source health
 
@@ -100,5 +91,5 @@
 - `hn-hiring`: ok (925)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (24)
-- `weworkremotely`: ok (381)
+- `remotive`: ok (22)
+- `weworkremotely`: ok (373)
