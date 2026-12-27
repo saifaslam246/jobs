@@ -1,10 +1,10 @@
 {
   "stats": {
-    "scanned": 2253,
-    "kept": 988,
-    "shortlist": 11,
-    "with_contact_email": 160,
-    "generated_at": "2026-12-26T11:49:21+00:00"
+    "scanned": 2234,
+    "kept": 951,
+    "shortlist": 12,
+    "with_contact_email": 161,
+    "generated_at": "2026-12-27T11:56:28+00:00"
   },
   "sources": {
     "remotive": {
@@ -29,7 +29,7 @@
     },
     "weworkremotely": {
       "ok": true,
-      "count": 373
+      "count": 358
     },
     "hn-hiring": {
       "ok": true,

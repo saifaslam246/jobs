@@ -1,6 +1,6 @@
-# Job digest - 2026-12-26 11:49 UTC
+# Job digest - 2026-12-27 11:56 UTC
 
-**2253 scanned - 988 relevant - 11 new shortlist - 160 with a direct contact email**
+**2234 scanned - 951 relevant - 12 new shortlist - 161 with a direct contact email**
 
 ## New shortlist
 
@@ -10,6 +10,14 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
+
+### 76 | Full Stack Software Engineer - SkyCell AG
+`remoteok` | n/a | salary n/a - contact: `talent@skycell.ch`
+
+<https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530>
+
+- **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
+- **CV needs to cover:** java, kafka
 
 ### 74 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -40,14 +48,6 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 62 | Staff Backend Engineer, Hierarchy - ClickUp
-`jobicy` | USA | salary n/a - contact: `AskPeople@ClickUp.com`
-
-<https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2>
-
-- **Why:** stack match: angular, docker, express, nestjs, node.js, postgresql, react, typescript; core-stack role title; familiar domain: saas; direct contact email in posting
-- **CV needs to cover:** kubernetes, vue, kafka, microservices
-
 ### 61 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
 
@@ -62,12 +62,13 @@
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
 
-### 58 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
-`hn-hiring` | See post | salary n/a
+### 58 | Senior Full-Stack Software Engineer, (Forward Deployed), GPS - scaleai
+`arbeitnow` | London | salary n/a
 
-<https://news.ycombinator.com/item?id=50779805>
+<https://www.arbeitnow.co.uk/jobs/companies/scaleai/senior-full-stack-software-engineer-forward-deployed-gps-london-358371>
 
-- **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
+- **Why:** stack match: aws, docker, mongodb, next.js, node.js, postgresql, react, typescript; full-stack role; posted in last 48h
+- **CV needs to cover:** kubernetes, azure, gcp
 
 ### 57 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
@@ -75,6 +76,13 @@
 <https://news.ycombinator.com/item?id=50717205>
 
 - **Why:** stack match: node.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: part time, consulting
+
+### 56 | Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week We build Akademeia Boardroom, g - Akademeia Technologies
+`hn-hiring` | See post | salary n/a
+
+<https://news.ycombinator.com/item?id=50779805>
+
+- **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
 ### 56 | Fullstack Engineer - Dispatch
 `jobicy` | USA | salary n/a
@@ -92,4 +100,4 @@
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (22)
-- `weworkremotely`: ok (373)
+- `weworkremotely`: ok (358)
