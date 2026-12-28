@@ -1,6 +1,6 @@
-# Job digest - 2026-12-27 11:56 UTC
+# Job digest - 2026-12-28 14:40 UTC
 
-**2234 scanned - 951 relevant - 12 new shortlist - 161 with a direct contact email**
+**2209 scanned - 948 relevant - 12 new shortlist - 159 with a direct contact email**
 
 ## New shortlist
 
@@ -10,14 +10,6 @@
 <https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
 
 - **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
-
-### 76 | Full Stack Software Engineer - SkyCell AG
-`remoteok` | n/a | salary n/a - contact: `talent@skycell.ch`
-
-<https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530>
-
-- **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
-- **CV needs to cover:** java, kafka
 
 ### 74 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
@@ -41,6 +33,22 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
+### 72 | Full Stack Software Engineer - SkyCell AG
+`remoteok` | n/a | salary n/a - contact: `talent@skycell.ch`
+
+<https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530>
+
+- **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
+- **CV needs to cover:** java, kafka
+
+### 70 | Full Stack Engineer - 3Y Health
+`jobicy` | Canada | salary n/a
+
+<https://jobicy.com/jobs/172207-full-stack-engineer-16>
+
+- **Why:** stack match: aws, graphql, nestjs, next.js, postgresql, react, react native, stripe, typescript; full-stack role; familiar domain: billing, healthcare, insurance; posted in last 48h
+- **CV needs to cover:** terraform, go, kotlin
+
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
 
@@ -55,20 +63,20 @@
 
 - **Why:** stack match: react, react native; JS/TypeScript shop; core-stack role title; contract/part-time signal: freelance, part time
 
-### 60 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
+### 60 | Founding Engineer - 3Y Health
+`jobicy` | Canada | salary n/a
+
+<https://jobicy.com/jobs/172214-founding-engineer-3>
+
+- **Why:** stack match: aws, graphql, nestjs, next.js, postgresql, react, react native, stripe, typescript; familiar domain: billing, healthcare, insurance; posted in last 48h
+- **CV needs to cover:** terraform, go, kotlin
+
+### 58 | AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germa - AI Sound Lab (4M music producers)
 `hn-hiring` | See post | salary n/a - contact: `jamesdohn@protonmail.com`
 
 <https://news.ycombinator.com/item?id=50785111>
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
-
-### 58 | Senior Full-Stack Software Engineer, (Forward Deployed), GPS - scaleai
-`arbeitnow` | London | salary n/a
-
-<https://www.arbeitnow.co.uk/jobs/companies/scaleai/senior-full-stack-software-engineer-forward-deployed-gps-london-358371>
-
-- **Why:** stack match: aws, docker, mongodb, next.js, node.js, postgresql, react, typescript; full-stack role; posted in last 48h
-- **CV needs to cover:** kubernetes, azure, gcp
 
 ### 57 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
@@ -84,13 +92,6 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 56 | Fullstack Engineer - Dispatch
-`jobicy` | USA | salary n/a
-
-<https://jobicy.com/jobs/171500-fullstack-engineer-3>
-
-- **Why:** stack match: node.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: fintech, insurance, saas
-
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
@@ -99,5 +100,5 @@
 - `hn-hiring`: ok (925)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (22)
-- `weworkremotely`: ok (358)
+- `remotive`: ok (20)
+- `weworkremotely`: ok (340)
