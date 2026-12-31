@@ -1,15 +1,8 @@
-# Job digest - 2026-12-30 12:59 UTC
+# Job digest - 2026-12-31 13:19 UTC
 
-**2203 scanned - 914 relevant - 14 new shortlist - 161 with a direct contact email**
+**2169 scanned - 823 relevant - 14 new shortlist - 134 with a direct contact email**
 
 ## New shortlist
-
-### 83 | Full-Stack Developer - Fluence International, Inc.
-`remotive` | Worldwide | $3.5k–$5k/month - contact: `techjobs@fluencetraining.com`
-
-<https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165>
-
-- **Why:** stack match: aws, docker, next.js, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, b2b
 
 ### 83 | Senior Full Stack Product Engineer (TypeScript) - Maze
 `jobicy` | Canada,  Netherlands,  Portugal,  Spain,  UK | salary n/a
@@ -64,6 +57,13 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
+### 62 | Founding Software Engineer - Neuroscale AI
+`remoteok` | n/a | $150000 - $200000
+
+<https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578>
+
+- **Why:** stack match: next.js, react, redis, typescript; JS/TypeScript shop; contract/part-time signal: contract; familiar domain: saas, scheduling
+
 ### 59 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
 
@@ -92,21 +92,21 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 56 | Staff Software Engineer - Malt
-`arbeitnow` | Paris | salary n/a
+### 56 | Medior/Senior Full Stack Developer - Momo Medical
+`arbeitnow` | Delft, Zuid-Holland, Netherlands | salary n/a
 
-<https://www.arbeitnow.fr/jobs/companies/malt/staff-software-engineer-paris-58295>
+<https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142>
 
-- **Why:** stack match: docker, mongodb, playwright, postgresql, redis, typescript; contract/part-time signal: freelance; familiar domain: fintech, healthcare, insurance; posted in last 48h
-- **CV needs to cover:** kubernetes, terraform, java, kotlin, vue, elasticsearch, kafka, rabbitmq
+- **Why:** stack match: aws, docker, express, flutter, postgresql, react, typescript; full-stack role; familiar domain: healthcare; posted in last 48h
+- **CV needs to cover:** go, kotlin, swift
 
-### 56 | Product Engineer - Reversinglabs
-`arbeitnow` | Germany | salary n/a
+### 56 | Founding Engineer (Product) - Riplo
+`arbeitnow` | London | salary n/a
 
-<https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520>
+<https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414>
 
-- **Why:** stack match: docker, postgresql, react, typescript; contract/part-time signal: contract; remote; EU/Austria friendly
-- **CV needs to cover:** django, storybook
+- **Why:** stack match: aws, next.js, postgresql, react, redis, tailwind, typescript; contract/part-time signal: consultant, consulting; familiar domain: saas; posted in last 48h
+- **CV needs to cover:** terraform
 
 ## Source health
 
@@ -116,5 +116,5 @@
 - `hn-hiring`: ok (922)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
-- `remotive`: ok (20)
-- `weworkremotely`: ok (314)
+- `remotive`: ok (18)
+- `weworkremotely`: ok (293)
