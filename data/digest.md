@@ -1,16 +1,8 @@
-# Job digest - 2026-12-31 13:19 UTC
+# Job digest - 2027-01-01 13:50 UTC
 
-**2169 scanned - 823 relevant - 14 new shortlist - 134 with a direct contact email**
+**2151 scanned - 795 relevant - 12 new shortlist - 130 with a direct contact email**
 
 ## New shortlist
-
-### 83 | Senior Full Stack Product Engineer (TypeScript) - Maze
-`jobicy` | Canada,  Netherlands,  Portugal,  Spain,  UK | salary n/a
-
-<https://jobicy.com/jobs/173309-senior-full-stack-product-engineer-typescript-2>
-
-- **Why:** stack match: aws, graphql, nestjs, next.js, node.js, postgresql, react, typescript; full-stack role; contract/part-time signal: b2b; familiar domain: booking, insurance, saas
-- **CV needs to cover:** kubernetes
 
 ### 73 | SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack & Creative Frontend Engineer (4+ yrs). I architect high-concurrency Next.js/TypeScript and Node/Nes - SEEKING FREELANCE - Egypt (UTC+2, full EU/UK overlap) - Remote Senior Full-Stack
 `hn-hiring` | See post | salary n/a - contact: `noordragon2004@gmail.com`
@@ -34,14 +26,6 @@
 - **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
 - **CV needs to cover:** java, kafka
 
-### 70 | Full Stack AI Engineer - 3Y Health
-`jobicy` | Canada | salary n/a
-
-<https://jobicy.com/jobs/173178-full-stack-ai-engineer-3>
-
-- **Why:** stack match: aws, graphql, nestjs, next.js, postgresql, react, react native, stripe, typescript; full-stack role; familiar domain: billing, healthcare, insurance; posted in last 48h
-- **CV needs to cover:** terraform, go, kotlin
-
 ### 70 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
 
@@ -57,12 +41,13 @@
 
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
-### 62 | Founding Software Engineer - Neuroscale AI
-`remoteok` | n/a | $150000 - $200000
+### 64 | KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH
+`arbeitnow` | Stuttgart | salary n/a
 
-<https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578>
+<https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040>
 
-- **Why:** stack match: next.js, react, redis, typescript; JS/TypeScript shop; contract/part-time signal: contract; familiar domain: saas, scheduling
+- **Why:** stack match: angular, aws, flutter, node.js, react, react native, typescript; full-stack role; remote; posted in last 48h
+- **CV needs to cover:** vue, azure
 
 ### 59 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -77,6 +62,13 @@
 <https://news.ycombinator.com/item?id=50785111>
 
 - **Why:** stack match: next.js, postgresql, react, typescript; full-stack role; contract/part-time signal: contractor; remote
+
+### 58 | Founding Software Engineer - Neuroscale AI
+`remoteok` | n/a | $150000 - $200000
+
+<https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578>
+
+- **Why:** stack match: next.js, react, redis, typescript; JS/TypeScript shop; contract/part-time signal: contract; familiar domain: saas, scheduling
 
 ### 57 | *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consultin - *Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development
 `hn-hiring` | See post | salary n/a - contact: `terawhale@thinkwell-ai.online`
@@ -100,14 +92,6 @@
 - **Why:** stack match: aws, docker, express, flutter, postgresql, react, typescript; full-stack role; familiar domain: healthcare; posted in last 48h
 - **CV needs to cover:** go, kotlin, swift
 
-### 56 | Founding Engineer (Product) - Riplo
-`arbeitnow` | London | salary n/a
-
-<https://www.arbeitnow.co.uk/jobs/companies/riplo/founding-engineer-product-london-41414>
-
-- **Why:** stack match: aws, next.js, postgresql, react, redis, tailwind, typescript; contract/part-time signal: consultant, consulting; familiar domain: saas; posted in last 48h
-- **CV needs to cover:** terraform
-
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
@@ -117,4 +101,4 @@
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (18)
-- `weworkremotely`: ok (293)
+- `weworkremotely`: ok (266)
