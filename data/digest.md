@@ -1,6 +1,6 @@
-# Job digest - 2027-01-01 13:50 UTC
+# Job digest - 2027-01-02 12:28 UTC
 
-**2151 scanned - 795 relevant - 12 new shortlist - 130 with a direct contact email**
+**2132 scanned - 773 relevant - 14 new shortlist - 127 with a direct contact email**
 
 ## New shortlist
 
@@ -18,14 +18,6 @@
 
 - **Why:** stack match: mongodb, next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; direct contact email in posting
 
-### 72 | Full Stack Software Engineer - SkyCell AG
-`remoteok` | n/a | salary n/a - contact: `talent@skycell.ch`
-
-<https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530>
-
-- **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
-- **CV needs to cover:** java, kafka
-
 ### 70 | Senior React Full-stack Developer - Lemon.io
 `weworkremotely` | Anywhere in the World | salary n/a
 
@@ -33,6 +25,14 @@
 
 - **Why:** stack match: angular, aws, next.js, node.js, react, react native, typescript; full-stack role; contract/part-time signal: contract; remote
 - **CV needs to cover:** rust, java, vue, svelte, azure, gcp
+
+### 68 | Full Stack Software Engineer - SkyCell AG
+`remoteok` | n/a | salary n/a - contact: `talent@skycell.ch`
+
+<https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530>
+
+- **Why:** stack match: docker, playwright, postgresql, react, typescript; full-stack role; contract/part-time signal: contract; familiar domain: healthcare, logistics
+- **CV needs to cover:** java, kafka
 
 ### 66 | Collabify | Senior Full-Stack Engineer (backend-heavy) | REMOTE (worldwide) | Contract, 4–5 months | $3,000–4,000/month I'm looking to hire our first engineer to own architecture a - Collabify
 `hn-hiring` | See post | salary n/a
@@ -42,12 +42,28 @@
 - **Why:** stack match: next.js, node.js, postgresql, react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract
 
 ### 64 | KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d) - Rockstardevelopers GmbH
-`arbeitnow` | Stuttgart | salary n/a
+`arbeitnow` | Berlin | salary n/a
 
 <https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040>
 
 - **Why:** stack match: angular, aws, flutter, node.js, react, react native, typescript; full-stack role; remote; posted in last 48h
 - **CV needs to cover:** vue, azure
+
+### 62 | Senior Software Engineer - 3Y Health
+`jobicy` | Canada | salary n/a
+
+<https://jobicy.com/jobs/174528-senior-software-engineer-5>
+
+- **Why:** stack match: aws, graphql, nestjs, next.js, postgresql, react, react native, stripe, typescript; familiar domain: billing, healthcare, insurance; posted in last 48h
+- **CV needs to cover:** terraform, go, kotlin
+
+### 60 | Member of Technical Staff - 3Y Health
+`jobicy` | Canada | salary n/a
+
+<https://jobicy.com/jobs/174509-member-of-technical-staff>
+
+- **Why:** stack match: aws, graphql, nestjs, next.js, postgresql, react, react native, stripe, typescript; familiar domain: billing, healthcare, insurance; posted in last 48h
+- **CV needs to cover:** terraform, go, kotlin
 
 ### 59 | Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, m - Serendy
 `hn-hiring` | See post | salary n/a - contact: `info@serendy.ai`
@@ -84,21 +100,21 @@
 
 - **Why:** stack match: react, typescript; JS/TypeScript shop; full-stack role; contract/part-time signal: contract, part time
 
-### 56 | Medior/Senior Full Stack Developer - Momo Medical
-`arbeitnow` | Delft, Zuid-Holland, Netherlands | salary n/a
+### 56 | Senior Software Engineer (Frontend focus) - Ecosia
+`arbeitnow` | Berlin / fully remote | salary n/a
 
-<https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142>
+<https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443>
 
-- **Why:** stack match: aws, docker, express, flutter, postgresql, react, typescript; full-stack role; familiar domain: healthcare; posted in last 48h
-- **CV needs to cover:** go, kotlin, swift
+- **Why:** stack match: aws, node.js, react, typescript; core-stack role title; contract/part-time signal: contract, freelance; remote
+- **CV needs to cover:** kubernetes, terraform, go, vue
 
 ## Source health
 
 - `adzuna`: FAILED (0) - ADZUNA_APP_ID/KEY secrets not set - Austria/Germany coverage is reduced
-- `arbeitnow`: ok (900)
+- `arbeitnow`: ok (898)
 - `himalayas`: ok (20)
 - `hn-hiring`: ok (922)
 - `jobicy`: ok (100)
 - `remoteok`: ok (100)
 - `remotive`: ok (18)
-- `weworkremotely`: ok (266)
+- `weworkremotely`: ok (248)
